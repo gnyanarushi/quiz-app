@@ -1,0 +1,81 @@
+ body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(190, 210, 213);
+ }
+
+
+.container{
+    background-color: rgba(234, 227, 102, 0.523);
+    height: 50%;
+    width: 50%;
+    padding: 40px;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+
+}
+ 
+.container h1
+
+{
+     
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    cursor: crosshair;
+}
+
+
+#submit-btn{
+    background-color:rgb(128, 184, 128);
+    border: none;
+    padding: 5px;
+    border-radius: 6px;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+#quiz-container{
+    background-color: #d6e5df;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 50%;
+    width: 60%;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 23px;
+}
+#quiz-container h1{
+    background-color: #437155;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    
+}
+#options-container{
+     
+    display: flex;
+    flex-direction: column;
+     
+}
+#options-container button{
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(164, 164, 219);
+    color: white;
+    font-size: 19px;
+}
+
+#retakebtn{
+    border: none;
+    background-color: rgb(205, 92, 92);
+    padding: 5px;
+    border-radius: 6px;
+}
